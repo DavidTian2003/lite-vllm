@@ -1,0 +1,14 @@
+# Note: PyTorch (torch>=2.5 with CUDA 12.4) and Triton are expected to be
+# pre-installed in the cloud GPU image. Do NOT pin torch here.
+# flash-attn should be installed separately using a prebuilt wheel matching
+# your Python + PyTorch + CUDA version (see README.md).
+
+transformers>=4.51.0
+safetensors>=0.4.3
+xxhash>=3.4.0
+accelerate>=0.34.0
+datasets>=2.19.0
+numpy>=1.24.0
+tqdm>=4.66.0
+pytest>=8.0.0
+pyzmq>=26.0.0

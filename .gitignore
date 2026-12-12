@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights & datasets (never commit large binary files)
+models/
+weights/
+checkpoints/
+data/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & profiling traces
+*.log
+*.nsys-rep
+*.sqlite
+traces/

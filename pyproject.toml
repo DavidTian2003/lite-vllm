@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano-vllm-opt"
+version = "0.2.0"
+description = "Optimized lightweight LLM inference engine extended from nano-vLLM."
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "transformers>=4.51.0",
+    "safetensors>=0.4.3",
+    "xxhash>=3.4.0",
+    "numpy>=1.24.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "datasets>=2.19.0",
+    "pyzmq>=26.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nanovllm*"]
